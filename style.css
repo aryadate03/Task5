@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url('https://weathersource.com/wp-content/uploads/2020/02/49134407986_6e233a9f76_b.jpg') no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding-top: 80px;
+  background: rgba(0, 0, 0, 0.4);
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#weather-data {
+  margin-top: 30px;
+  font-size: 18px;
+}
